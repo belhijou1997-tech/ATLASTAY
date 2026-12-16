@@ -1,0 +1,8 @@
+# Large video assets (kept on Google Drive, not in git)
+assets/*.MOV
+assets/*.mov
+assets/*.mp4
+assets/*.MP4
+
+# HyperFrames build artifacts and check reports
+.hyperframes/
