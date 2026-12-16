@@ -1,0 +1,34 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "bed_ambient",
+   "file": "bed_ambient.wav",
+   "files": [
+    "bed_ambient.wav"
+   ],
+   "sound": "room_tone/quiet",
+   "dur_s": 25.0,
+   "lufs_max": -22.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "bed_music",
+   "file": "bed_music.wav",
+   "files": [
+    "bed_music.wav"
+   ],
+   "sound": "bed/warm",
+   "dur_s": 25.714,
+   "lufs_max": -26.0,
+   "loop": true,
+   "ok": true,
+   "pitch": "F3"
+  }
+ ]
+}

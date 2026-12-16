@@ -1,0 +1,512 @@
+[
+  {
+    "id": "w0",
+    "text": "Crescere",
+    "start": 0,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "fra",
+    "start": 0.56,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "due",
+    "start": 0.72,
+    "end": 0.88
+  },
+  {
+    "id": "w3",
+    "text": "mondi",
+    "start": 0.88,
+    "end": 1.2
+  },
+  {
+    "id": "w4",
+    "text": "ti",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "id": "w5",
+    "text": "spezza",
+    "start": 1.36,
+    "end": 1.76
+  },
+  {
+    "id": "w6",
+    "text": "e",
+    "start": 1.92,
+    "end": 2.08
+  },
+  {
+    "id": "w7",
+    "text": "ti",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "id": "w8",
+    "text": "costruisce.",
+    "start": 2.24,
+    "end": 3.04
+  },
+  {
+    "id": "w9",
+    "text": "Hai",
+    "start": 3.04,
+    "end": 3.28
+  },
+  {
+    "id": "w10",
+    "text": "due",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "id": "w11",
+    "text": "case,",
+    "start": 3.44,
+    "end": 3.76
+  },
+  {
+    "id": "w12",
+    "text": "ma",
+    "start": 3.76,
+    "end": 3.92
+  },
+  {
+    "id": "w13",
+    "text": "a",
+    "start": 3.92,
+    "end": 4
+  },
+  {
+    "id": "w14",
+    "text": "volte",
+    "start": 4,
+    "end": 4.32
+  },
+  {
+    "id": "w15",
+    "text": "non",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "id": "w16",
+    "text": "ti",
+    "start": 4.48,
+    "end": 4.64
+  },
+  {
+    "id": "w17",
+    "text": "senti",
+    "start": 4.64,
+    "end": 4.8
+  },
+  {
+    "id": "w18",
+    "text": "nessuna",
+    "start": 4.96,
+    "end": 5.28
+  },
+  {
+    "id": "w19",
+    "text": "delle",
+    "start": 5.28,
+    "end": 5.44
+  },
+  {
+    "id": "w20",
+    "text": "due.",
+    "start": 5.44,
+    "end": 5.76
+  },
+  {
+    "id": "w21",
+    "text": "Due",
+    "start": 5.76,
+    "end": 6
+  },
+  {
+    "id": "w22",
+    "text": "lingue,",
+    "start": 6,
+    "end": 6.4
+  },
+  {
+    "id": "w23",
+    "text": "ma",
+    "start": 6.4,
+    "end": 6.56
+  },
+  {
+    "id": "w24",
+    "text": "nessuno",
+    "start": 6.56,
+    "end": 6.88
+  },
+  {
+    "id": "w25",
+    "text": "descrive",
+    "start": 6.88,
+    "end": 7.36
+  },
+  {
+    "id": "w26",
+    "text": "quello",
+    "start": 7.36,
+    "end": 7.52
+  },
+  {
+    "id": "w27",
+    "text": "che",
+    "start": 7.52,
+    "end": 7.68
+  },
+  {
+    "id": "w28",
+    "text": "provi.",
+    "start": 7.68,
+    "end": 7.92
+  },
+  {
+    "id": "w29",
+    "text": "Due",
+    "start": 8,
+    "end": 8.24
+  },
+  {
+    "id": "w30",
+    "text": "identità,",
+    "start": 8.24,
+    "end": 8.72
+  },
+  {
+    "id": "w31",
+    "text": "ma",
+    "start": 8.72,
+    "end": 8.88
+  },
+  {
+    "id": "w32",
+    "text": "entrambi",
+    "start": 8.88,
+    "end": 9.2
+  },
+  {
+    "id": "w33",
+    "text": "sfuggono",
+    "start": 9.2,
+    "end": 9.76
+  },
+  {
+    "id": "w34",
+    "text": "quando",
+    "start": 9.76,
+    "end": 9.92
+  },
+  {
+    "id": "w35",
+    "text": "provi",
+    "start": 9.92,
+    "end": 10.24
+  },
+  {
+    "id": "w36",
+    "text": "a",
+    "start": 10.24,
+    "end": 10.4
+  },
+  {
+    "id": "w37",
+    "text": "definirle.",
+    "start": 10.4,
+    "end": 10.88
+  },
+  {
+    "id": "w38",
+    "text": "Eppure",
+    "start": 10.96,
+    "end": 11.44
+  },
+  {
+    "id": "w39",
+    "text": "è",
+    "start": 11.44,
+    "end": 11.6
+  },
+  {
+    "id": "w40",
+    "text": "proprio",
+    "start": 11.68,
+    "end": 11.92
+  },
+  {
+    "id": "w41",
+    "text": "lì,",
+    "start": 11.92,
+    "end": 12.24
+  },
+  {
+    "id": "w42",
+    "text": "in",
+    "start": 12.24,
+    "end": 12.4
+  },
+  {
+    "id": "w43",
+    "text": "quello",
+    "start": 12.4,
+    "end": 12.72
+  },
+  {
+    "id": "w44",
+    "text": "spazio",
+    "start": 12.72,
+    "end": 13.04
+  },
+  {
+    "id": "w45",
+    "text": "confuso,",
+    "start": 13.04,
+    "end": 13.44
+  },
+  {
+    "id": "w46",
+    "text": "che",
+    "start": 13.44,
+    "end": 13.6
+  },
+  {
+    "id": "w47",
+    "text": "ha",
+    "start": 13.76,
+    "end": 13.84
+  },
+  {
+    "id": "w48",
+    "text": "scelto",
+    "start": 13.92,
+    "end": 14.16
+  },
+  {
+    "id": "w49",
+    "text": "vero",
+    "start": 14.24,
+    "end": 14.48
+  },
+  {
+    "id": "w50",
+    "text": "valore.",
+    "start": 14.48,
+    "end": 14.8
+  },
+  {
+    "id": "w51",
+    "text": "E",
+    "start": 14.8,
+    "end": 15.04
+  },
+  {
+    "id": "w52",
+    "text": "capisci",
+    "start": 15.04,
+    "end": 15.52
+  },
+  {
+    "id": "w53",
+    "text": "che",
+    "start": 15.52,
+    "end": 15.76
+  },
+  {
+    "id": "w54",
+    "text": "non",
+    "start": 15.76,
+    "end": 16
+  },
+  {
+    "id": "w55",
+    "text": "devi",
+    "start": 16,
+    "end": 16.4
+  },
+  {
+    "id": "w56",
+    "text": "scegliere,",
+    "start": 16.4,
+    "end": 16.96
+  },
+  {
+    "id": "w57",
+    "text": "puoi",
+    "start": 16.96,
+    "end": 17.28
+  },
+  {
+    "id": "w58",
+    "text": "essere",
+    "start": 17.28,
+    "end": 17.52
+  },
+  {
+    "id": "w59",
+    "text": "entrambe",
+    "start": 17.52,
+    "end": 17.92
+  },
+  {
+    "id": "w60",
+    "text": "le",
+    "start": 17.92,
+    "end": 18
+  },
+  {
+    "id": "w61",
+    "text": "cose.",
+    "start": 18,
+    "end": 18.4
+  },
+  {
+    "id": "w62",
+    "text": "La",
+    "start": 18.4,
+    "end": 18.48
+  },
+  {
+    "id": "w63",
+    "text": "verità",
+    "start": 18.48,
+    "end": 18.88
+  },
+  {
+    "id": "w64",
+    "text": "è",
+    "start": 18.88,
+    "end": 18.96
+  },
+  {
+    "id": "w65",
+    "text": "che",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "id": "w66",
+    "text": "il",
+    "start": 19.2,
+    "end": 19.28
+  },
+  {
+    "id": "w67",
+    "text": "viaggio",
+    "start": 19.28,
+    "end": 19.76
+  },
+  {
+    "id": "w68",
+    "text": "pesa",
+    "start": 19.76,
+    "end": 20.16
+  },
+  {
+    "id": "w69",
+    "text": "sì,",
+    "start": 20.16,
+    "end": 20.4
+  },
+  {
+    "id": "w70",
+    "text": "ma",
+    "start": 20.4,
+    "end": 20.56
+  },
+  {
+    "id": "w71",
+    "text": "è",
+    "start": 20.56,
+    "end": 20.64
+  },
+  {
+    "id": "w72",
+    "text": "quel",
+    "start": 20.72,
+    "end": 20.88
+  },
+  {
+    "id": "w73",
+    "text": "peso",
+    "start": 20.88,
+    "end": 21.28
+  },
+  {
+    "id": "w74",
+    "text": "che",
+    "start": 21.28,
+    "end": 21.6
+  },
+  {
+    "id": "w75",
+    "text": "ti",
+    "start": 21.6,
+    "end": 21.76
+  },
+  {
+    "id": "w76",
+    "text": "dà",
+    "start": 21.76,
+    "end": 22
+  },
+  {
+    "id": "w77",
+    "text": "la",
+    "start": 22,
+    "end": 22.08
+  },
+  {
+    "id": "w78",
+    "text": "forza",
+    "start": 22.08,
+    "end": 22.4
+  },
+  {
+    "id": "w79",
+    "text": "per",
+    "start": 22.4,
+    "end": 22.56
+  },
+  {
+    "id": "w80",
+    "text": "camminare",
+    "start": 22.56,
+    "end": 22.96
+  },
+  {
+    "id": "w81",
+    "text": "più",
+    "start": 22.96,
+    "end": 23.12
+  },
+  {
+    "id": "w82",
+    "text": "lontano",
+    "start": 23.12,
+    "end": 23.52
+  },
+  {
+    "id": "w83",
+    "text": "degli",
+    "start": 23.6,
+    "end": 23.84
+  },
+  {
+    "id": "w84",
+    "text": "altri.",
+    "start": 23.84,
+    "end": 24.08
+  }
+]
